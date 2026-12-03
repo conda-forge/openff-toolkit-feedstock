@@ -37,12 +37,13 @@ outputs:
         - networkx >=2.5
         - xmltodict
         - bson
-        - python-constraint
+        - python-constraint2
         - cachetools
       run_constrained:
         - openforcefield ==9999999999
         - pydantic <3.0.0a0
         - qcportal >=0.50.0
+        - qcelemental >=0.50
 
     test:
       requires:
@@ -92,7 +93,7 @@ outputs:
         - jupyterlab
         - nglview
         - mdtraj
-        - qcelemental
+        - qcelemental >=0.50.0
         - qcportal >=0.50.0
         - qcengine
         - pdbfixer
